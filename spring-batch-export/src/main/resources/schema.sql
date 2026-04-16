@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS person (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(20) NOT NULL,
+    dob VARCHAR(10) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS person_export_stage (
+    source_id BIGINT PRIMARY KEY,
+    name VARCHAR(20) NOT NULL,
+    dob VARCHAR(10) NOT NULL
+);

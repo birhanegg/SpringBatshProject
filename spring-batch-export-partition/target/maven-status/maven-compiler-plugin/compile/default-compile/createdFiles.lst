@@ -1,0 +1,9 @@
+com\example\partition\listener\BatchSkipListener.class
+com\example\partition\model\Person.class
+com\example\partition\config\PartitionBatchConfig.class
+com\example\partition\processor\PersonItemProcessor.class
+com\example\partition\model\PartitionRow.class
+com\example\partition\partitioner\IdRangePartitioner.class
+com\example\partition\tasklet\MergePartitionFilesTasklet.class
+com\example\partition\SpringBatchExportPartitionApplication.class
+com\example\partition\exception\InvalidPersonException.class
